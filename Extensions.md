@@ -7,3 +7,9 @@ Preformatted text blocks allows for a line of "alt text", much like Markdown. If
 ## ANSI escape codes
 
 If the alt text is `ansi`, ANSI color codes are parsed within the block.
+
+## Emoji favicons
+
+If a `/favicon.txt` URL is found at the current host, an attempt is made to parse the emoji contained within with Twemoji and set the image as favicon.
+
+[RFC: gemini://mozz.us/files/rfc_gemini_favicon.gmi](gemini://mozz.us/files/rfc_gemini_favicon.gmi)
